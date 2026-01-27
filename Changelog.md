@@ -1,6 +1,5 @@
-# Changelog
-
 ## Planetoid-DB 0.7.18.45
+
 * Updated version number by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/238
 * Moved terminology docs to subfolder "Resources\TerminologyDocs" by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/239
 * Updated I10nStrings resources by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/240

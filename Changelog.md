@@ -384,7 +384,7 @@
 **Full Changelog**: https://github.com/mjohne/Planetoid-DB/compare/0.3.0.18...0.3.1.19
 
 
-## Panetoid-DB 0.3.0.18
+## Planetoid-DB 0.3.0.18
 
 **Full Changelog**: https://github.com/mjohne/Planetoid-DB/compare/0.2.3.17...0.3.0.18
 

@@ -136,7 +136,7 @@
 * Updated to version 0.7.19.46 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/290
 * Fix review comment issues from PR #290 by @Copilot in https://github.com/mjohne/Planetoid-DB/pull/291DB/pull/291
 
-** New Contributors**
+**New Contributors**
 * @Copilot made their first contribution in https://github.com/mjohne/Planetoid-DB/pull/282
 
 **Full Changelog**: https://github.com/mjohne/Planetoid-DB/compare/0.7.18.45.25.1078...0.7.19.46.291.1142

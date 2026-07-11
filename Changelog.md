@@ -1,5 +1,17 @@
 # Changelog
 
+## Planetoid-DB 0.9.16.79
+
+* Updated image source in `README.md` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/830
+* Updated `CHANGELOG` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/831
+* Updated `NLog` package to version 6.1.4 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/832
+* Updated `HarfBuzzSharp` packages to version 14.2.1 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/833
+* Updated package version numbers by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/834
+* Updated to version 0.9.16.79 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/835
+
+**Full Changelog**: https://github.com/mjohne/Planetoid-DB/compare/0.9.15.78.828.2659...0.9.16.79.835.2747
+
+
 ## Planetoid-DB 0.9.15.78
 
 * Updated image link in `README.md` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/822
@@ -85,7 +97,7 @@
 
 ## Planetoid-DB 0.9.8.71
 
-* Updated image link in `README.md` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/764
+* Updated image link in README.md by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/764
 * Updated `CHANGELOG` for version 0.9.7.70 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/765
 * Added `AEIDiagram3DForm` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/770
 * Added `AEIDiagram3DForm.resx` resource file by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/771
@@ -142,7 +154,7 @@
 
 * Updated image link in `README.md` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/710
 * Updated CHANGELOG for version 0.9.3.66 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/711
-* Added `contextMenuSaveToFile` to `TableLayountContainer` in `MoidsOfOneMinorPlanetForm` and `MaxoidsOfOneMinorPlanetForm` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/712
+* Added `contextMenuSaveToFile` to `tableLayoutPanel` in `MoidsOfOneMinorPlanetForm` and `MaxoidsOfOneMinorPlanetForm` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/712
 * Fixed documentation comments by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/713
 * Added `MoidsAndMaxoidsOfOneMinorPlanetForm` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/714
 * Updated to 0.9.4.67 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/716
@@ -274,6 +286,7 @@
 
 ## Planetoid-DB 0.8.10.61
 
+## What's Changed
 * Updated image link in README.md by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/583
 * Updated CHANGELOG for version 0.8.9.60 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/584
 * Updated several `Krypton` packages by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/585
@@ -435,17 +448,17 @@
 * Fixed some errors in ArchiveMpcorbForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/431
 * Fixed some errors in ArchiveMpcorbForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/432
 * Enabled double buffering for the TableLayoutPanel to prevent flickering by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/434
-* Added some exports file formats and redesigned gui by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/435
+* Added export file formats and redesigned gui by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/435
 * Fixed some errors in ExportDataSheetForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/436
 * Replaced background image in SplashScreenForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/437
 * Added OrbitalResonanceForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/442
 * Added OrbitElementsGroupingForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/443
 * Added OrbitalResonanceForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/444
-* Enabled windows targeting by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/449
+* Enabled Windows targeting by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/449
 * Added banner image to README by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/450
 * Updated badge links to MijoSoftware repository by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/451
 * Added AsteroidFamiliesForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/452
-* Fixed some errors in AsteroidFamiliesForm() by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/453
+* Fixed some errors in AsteroidFamiliesForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/453
 * Added OrbitalResonancesOfAllMinorPlanetsForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/454
 * Fixed some errors in OrbitalResonancesOfAllMinorPlanetsForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/455
 * Added OrbitalResonancesFormOfOneMinorPlanet resources file by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/456
@@ -549,7 +562,7 @@
 * Converted ToolTip to KryptonToolTip in ExportDataSheetForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/370
 * Converted ToolTip to KryptonToolTip in FilterForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/371
 * Converted ToolTip to KryptonToolTip in SearchForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/372
-* Converted ToolTip to kryptonToolTip in PrintDataSheetForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/373
+** Converted ToolTip to kryptonToolTip in PrintDataSheetForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/373
 * Converted ToolTip To KryptonToolTip in RecordsSelectionForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/374
 * Converted ToolTip to KryptonToolTip in RecordsMainForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/375
 * Converted ToolTip to KryptonToolTip in PlanetoidDBForm by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/376
@@ -605,9 +618,9 @@
 * Renamed terminology_ReadableDesignaton.html to terminology_ReadableDesignation.html by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/285
 * Optimize performance and modernize codebase by @Copilot in https://github.com/mjohne/Planetoid-DB/pull/289
 * Updated to version 0.7.19.46 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/290
-* Fix review comment issues from PR #290 by @Copilot in https://github.com/mjohne/Planetoid-DB/pull/291DB/pull/291
+* Fix review comment issues from PR #290 by @Copilot in https://github.com/mjohne/Planetoid-DB/pull/291
 
-**New Contributors**
+## New Contributors
 * @Copilot made their first contribution in https://github.com/mjohne/Planetoid-DB/pull/282
 
 **Full Changelog**: https://github.com/mjohne/Planetoid-DB/compare/0.7.18.45.25.1078...0.7.19.46.291.1142

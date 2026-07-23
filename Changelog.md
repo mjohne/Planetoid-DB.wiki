@@ -6,7 +6,7 @@
 * Updated package version numbers by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/936
 * Updated to version 0.9.20.83 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/937
 
-**Full Changelog**: https://github.com/mjohne/Planetoid-DB/compare/0.9.19.82.872.2961...0.9.20.83.78.3005
+**Full Changelog**: https://github.com/mjohne/Planetoid-DB/compare/0.9.20.83.78.3005...0.9.20.83.934.3005
 
 
 ## Planetoid-DB 0.9.19.82

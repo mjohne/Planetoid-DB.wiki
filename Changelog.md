@@ -1,5 +1,3 @@
-# Changelog
-
 ## Planetoid-DB 0.9.25.88
 
 * Updated CHANGELOG for version 0.9.24.87 by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/1002

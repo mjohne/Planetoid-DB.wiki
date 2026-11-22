@@ -1,4 +1,4 @@
-## Planetoid-DB 0.9.33.96
+## Planetoid-DB 0.9.34.97
 
 * Updated `README.md` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/1331
 * Updated `CHANGELOG.md` by @mjohne in https://github.com/mjohne/Planetoid-DB/pull/1332

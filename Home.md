@@ -1,5 +1,3 @@
-<img alt="Screenshot of Planetoid-DB showing a tabular view of MPCORB.DAT orbital data" src="https://github.com/user-attachments/assets/16fe6334-b532-485b-8115-9ff1e68b337e" />
-
 # Planetoid-DB - Viewer for the MPCORB.DAT file
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=Planetoid-DB)
